@@ -1,4 +1,4 @@
-import { recipes } from "@/app/data/recipes";
+import { recipes } from "../../../../data/recipes";
 import Image from "next/image";
 
 type PageProps = {
